@@ -4,7 +4,7 @@ const fs=require('fs'),path=require('path'),{matchWine}=require('../src/match.js
 const root=path.join(__dirname,'..'),env=path.join(root,'.env');
 if(!process.env.GENRANK_API_KEY&&fs.existsSync(env))process.loadEnvFile(env);
 const API=process.env.GENRANK_API_BASE||'https://www.genrank.com/api/v2',CAT='products-food-wine',GAP=Number(process.env.GENRANK_GAP_MS||6500); // 1분 10건 한도에 맞춤
-const RAW=(process.env.GENRANK_API_KEY||'').trim(),KEY=(RAW.match(/grk_[\w-]+/)||[RAW])[0]; // 이름이나 따옴표까지 붙여넣어도 키만 쓴다
+const RAW=(process.env.GENRANK_API_KEY||'').trim(),KEY=(RAW.match(/grk_[\w-]+/)||[/^[\w-]{64}$/.test(RAW)?'grk_'+RAW:RAW])[0]; // 이름까지 붙여넣거나 앞의 grk_ 를 빠뜨려도 읽는다
 const mark=k=>require('crypto').createHash('sha256').update(k).digest('hex').slice(0,4);
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 async function get(p,tries=3){
