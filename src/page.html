@@ -1,0 +1,15 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{title}}</title><meta name="description" content="{{desc}}">{{canon}}
+<meta property="og:title" content="{{title}}"><meta property="og:description" content="{{desc}}"><meta name="theme-color" content="#f1efe9"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>{{css}}</style></head><body data-wine="{{id}}" data-open="{{open}}" data-ranks='{{ranks}}'>
+<header><p class="name"><a href="{{up}}./">손님이 AI 보고 왔대요</a></p>{{sample}}</header>
+<main><p class="who guest">손님</p><h1 class="said">「AI가 <b>{{say}}</b> 좋다던데, 있어요?」</h1>
+<details><summary>다른 와인을 말했으면</summary><ol>{{list}}</ol></details>
+<div class="pick" id="stock"><button type="button" data-v="yes" aria-pressed="false">가게에 있음</button><button type="button" data-v="no" aria-pressed="false">지금 없음</button></div>
+<noscript><p class="src">단추를 쓰려면 브라우저에서 자바스크립트를 켜야 합니다. 물어볼 것은 선물인지 모임인지, 받으실 분과의 관계, 평소 와인을 드시는지, 좋아하는 맛, 가격대입니다.</p></noscript>
+<p class="hint" id="hint">손님이 찾는 와인이 가게에 있는지 누르면, 바로 할 말이 여기에 나옵니다.</p>
+<section id="out" hidden aria-live="polite"><p class="who staff" id="lab"></p><p class="line" id="line"></p><div class="tag" id="tag" hidden><p><b id="tn"></b><span id="ts"></span></p><p class="price" id="tp"></p></div><div class="alt" id="alt" hidden></div><p class="ask" id="ask">손님 대답</p><div class="pick" id="ans"></div><p class="log" id="log"></p><button type="button" class="back" id="back" hidden>한 단계 뒤로</button></section>
+<section class="why">{{why}}</section></main>
+<footer><p>권하는 와인과 물어보는 순서는 와인바 소믈리에가 정했습니다. 가격은 2026년 12월 28일 온라인 판매가를 찾아 적은 것이라 가게마다 다릅니다.</p></footer>
+<script src="{{up}}flow.js"></script><script src="{{up}}app.js"></script></body></html>

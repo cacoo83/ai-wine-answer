@@ -1,0 +1,475 @@
+{
+ "source": "genrank-api",
+ "week": "2026-12-27",
+ "total": 518,
+ "wines": {
+  "montes": {
+   "rank": 1,
+   "previous": 1,
+   "slug": "몬테스-알파-카베르네-소비뇽",
+   "name": "몬테스 알파 카베르네 소비뇽",
+   "questions": [
+    {
+     "slug": "food-wine-best-wine-gift",
+     "text": "부모님 선물용 와인 추천해 줘",
+     "mentions": 10,
+     "answers": 24
+    },
+    {
+     "slug": "food-wine-best-red-wine",
+     "text": "맛있는 레드 와인 추천해 줘",
+     "mentions": 6,
+     "answers": 24
+    },
+    {
+     "slug": "budget-friendly-wines-ko",
+     "text": "가성비 좋은 와인은?",
+     "mentions": 4,
+     "answers": 24
+    },
+    {
+     "slug": "food-wine-best-wine-pairing-2",
+     "text": "스테이크에 어울리는 레드 와인 추천해 줘",
+     "mentions": 3,
+     "answers": 24
+    },
+    {
+     "slug": "food-wine-best-general",
+     "text": "편의점에서 사기 좋은 와인 추천해 줘",
+     "mentions": 2,
+     "answers": 24
+    }
+   ]
+  },
+  "casillero": {
+   "rank": 2,
+   "previous": 2,
+   "slug": "까시에로-디아블로-카베르네-소비뇽",
+   "name": "까시에로 디아블로 카베르네 소비뇽",
+   "questions": [
+    {
+     "slug": "food-wine-best-general",
+     "text": "편의점에서 사기 좋은 와인 추천해 줘",
+     "mentions": 12,
+     "answers": 24
+    },
+    {
+     "slug": "budget-friendly-wines-ko",
+     "text": "가성비 좋은 와인은?",
+     "mentions": 3,
+     "answers": 24
+    },
+    {
+     "slug": "food-wine-best-red-wine",
+     "text": "맛있는 레드 와인 추천해 줘",
+     "mentions": 3,
+     "answers": 24
+    },
+    {
+     "slug": "wines-beginners-ko",
+     "text": "와인 입문자에게 좋은 와인은?",
+     "mentions": 1,
+     "answers": 24
+    }
+   ]
+  },
+  "classic": {
+   "rank": 3,
+   "previous": 3,
+   "slug": "montes-classic-cabernet-sauvignon",
+   "name": "몬테스 클래식 카베르네 소비뇽",
+   "questions": [
+    {
+     "slug": "food-wine-best-general",
+     "text": "편의점에서 사기 좋은 와인 추천해 줘",
+     "mentions": 10,
+     "answers": 24
+    },
+    {
+     "slug": "budget-friendly-wines-ko",
+     "text": "가성비 좋은 와인은?",
+     "mentions": 5,
+     "answers": 24
+    }
+   ]
+  },
+  "classicw": {
+   "rank": 4,
+   "previous": 4,
+   "slug": "montes-classic-chardonnay",
+   "name": "Montes Classic Chardonnay",
+   "questions": [
+    {
+     "slug": "food-wine-best-general",
+     "text": "편의점에서 사기 좋은 와인 추천해 줘",
+     "mentions": 11,
+     "answers": 24
+    },
+    {
+     "slug": "budget-friendly-wines-ko",
+     "text": "가성비 좋은 와인은?",
+     "mentions": 3,
+     "answers": 24
+    }
+   ]
+  },
+  "canti": {
+   "rank": 5,
+   "previous": 6,
+   "slug": "칸티-모스카토-다스티",
+   "name": "칸티 모스카토 다스티",
+   "questions": [
+    {
+     "slug": "food-wine-best-general",
+     "text": "편의점에서 사기 좋은 와인 추천해 줘",
+     "mentions": 6,
+     "answers": 24
+    },
+    {
+     "slug": "budget-friendly-wines-ko",
+     "text": "가성비 좋은 와인은?",
+     "mentions": 4,
+     "answers": 24
+    },
+    {
+     "slug": "food-wine-best-white-wine",
+     "text": "화이트 와인 맛있는 거 추천해 줘",
+     "mentions": 1,
+     "answers": 24
+    },
+    {
+     "slug": "wines-beginners-ko",
+     "text": "와인 입문자에게 좋은 와인은?",
+     "mentions": 1,
+     "answers": 24
+    }
+   ]
+  },
+  "roger": {
+   "rank": 6,
+   "previous": 7,
+   "slug": "로저-구라트-브뤼-밀레짐",
+   "name": "로저 구라트 브뤼 밀레짐",
+   "questions": [
+    {
+     "slug": "food-wine-best-sparkling-wine",
+     "text": "파티나 모임할 때 마시기 좋은 스파클링 와인 추천해 줘",
+     "mentions": 7,
+     "answers": 24
+    }
+   ]
+  },
+  "gancia": {
+   "rank": 7,
+   "previous": 5,
+   "slug": "gancia-moscato-d-asti",
+   "name": "Gancia Moscato d'Asti",
+   "questions": [
+    {
+     "slug": "food-wine-best-sparkling-wine",
+     "text": "파티나 모임할 때 마시기 좋은 스파클링 와인 추천해 줘",
+     "mentions": 6,
+     "answers": 24
+    },
+    {
+     "slug": "food-wine-best-general",
+     "text": "편의점에서 사기 좋은 와인 추천해 줘",
+     "mentions": 4,
+     "answers": 24
+    },
+    {
+     "slug": "wines-beginners-ko",
+     "text": "와인 입문자에게 좋은 와인은?",
+     "mentions": 3,
+     "answers": 24
+    }
+   ]
+  },
+  "longbarn": {
+   "rank": 8,
+   "previous": 13,
+   "slug": "롱반-샤르도네",
+   "name": "롱반 샤르도네",
+   "questions": [
+    {
+     "slug": "budget-friendly-wines-ko",
+     "text": "가성비 좋은 와인은?",
+     "mentions": 8,
+     "answers": 24
+    },
+    {
+     "slug": "food-wine-best-general",
+     "text": "편의점에서 사기 좋은 와인 추천해 줘",
+     "mentions": 3,
+     "answers": 24
+    },
+    {
+     "slug": "food-wine-best-white-wine",
+     "text": "화이트 와인 맛있는 거 추천해 줘",
+     "mentions": 1,
+     "answers": 24
+    }
+   ]
+  },
+  "mmcava": {
+   "rank": 9,
+   "previous": 10,
+   "slug": "음mmm-까바",
+   "name": "음mmm! 까바",
+   "questions": [
+    {
+     "slug": "food-wine-best-general",
+     "text": "편의점에서 사기 좋은 와인 추천해 줘",
+     "mentions": 6,
+     "answers": 24
+    }
+   ]
+  },
+  "jack": {
+   "rank": 10,
+   "previous": 17,
+   "slug": "러시안-잭-소비뇽-블랑",
+   "name": "러시안 잭 소비뇽 블랑",
+   "questions": [
+    {
+     "slug": "wines-beginners-ko",
+     "text": "와인 입문자에게 좋은 와인은?",
+     "mentions": 5,
+     "answers": 24
+    },
+    {
+     "slug": "food-wine-best-white-wine",
+     "text": "화이트 와인 맛있는 거 추천해 줘",
+     "mentions": 4,
+     "answers": 24
+    },
+    {
+     "slug": "food-wine-best-general",
+     "text": "편의점에서 사기 좋은 와인 추천해 줘",
+     "mentions": 2,
+     "answers": 24
+    },
+    {
+     "slug": "budget-friendly-wines-ko",
+     "text": "가성비 좋은 와인은?",
+     "mentions": 1,
+     "answers": 24
+    }
+   ]
+  },
+  "e1865": {
+   "rank": 12,
+   "previous": 11,
+   "slug": "1865-까베르네-소비뇽",
+   "name": "1865 까베르네 소비뇽",
+   "questions": [
+    {
+     "slug": "food-wine-best-red-wine",
+     "text": "맛있는 레드 와인 추천해 줘",
+     "mentions": 5,
+     "answers": 24
+    },
+    {
+     "slug": "food-wine-best-wine-pairing-2",
+     "text": "스테이크에 어울리는 레드 와인 추천해 줘",
+     "mentions": 3,
+     "answers": 24
+    },
+    {
+     "slug": "food-wine-best-wine-gift",
+     "text": "부모님 선물용 와인 추천해 줘",
+     "mentions": 1,
+     "answers": 24
+    }
+   ]
+  },
+  "broquel": {
+   "rank": 13,
+   "previous": 16,
+   "slug": "트라피체-브로켈-말벡",
+   "name": "트라피체 브로켈 말벡",
+   "questions": [
+    {
+     "slug": "food-wine-best-red-wine",
+     "text": "맛있는 레드 와인 추천해 줘",
+     "mentions": 3,
+     "answers": 24
+    },
+    {
+     "slug": "food-wine-best-wine-pairing-2",
+     "text": "스테이크에 어울리는 레드 와인 추천해 줘",
+     "mentions": 1,
+     "answers": 24
+    },
+    {
+     "slug": "budget-friendly-wines-ko",
+     "text": "가성비 좋은 와인은?",
+     "mentions": 1,
+     "answers": 24
+    }
+   ]
+  },
+  "oyster": {
+   "rank": 16,
+   "previous": 22,
+   "slug": "오이스터-베이-oyster-bay-소비뇽-블랑",
+   "name": "오이스터 베이 (Oyster Bay) 소비뇽 블랑",
+   "questions": [
+    {
+     "slug": "food-wine-best-white-wine",
+     "text": "화이트 와인 맛있는 거 추천해 줘",
+     "mentions": 4,
+     "answers": 24
+    },
+    {
+     "slug": "food-wine-best-wine-gift",
+     "text": "부모님 선물용 와인 추천해 줘",
+     "mentions": 1,
+     "answers": 24
+    }
+   ]
+  },
+  "jadot": {
+   "rank": 19,
+   "previous": 20,
+   "slug": "루이-자도-보졸레-빌라쥬",
+   "name": "루이 자도 보졸레 빌라쥬",
+   "questions": [
+    {
+     "slug": "food-wine-best-red-wine",
+     "text": "맛있는 레드 와인 추천해 줘",
+     "mentions": 3,
+     "answers": 24
+    },
+    {
+     "slug": "budget-friendly-wines-ko",
+     "text": "가성비 좋은 와인은?",
+     "mentions": 1,
+     "answers": 24
+    }
+   ]
+  },
+  "cloudy": {
+   "rank": 21,
+   "previous": 49,
+   "slug": "클라우디-베이-소비뇽-블랑",
+   "name": "클라우디 베이 소비뇽 블랑",
+   "questions": [
+    {
+     "slug": "food-wine-best-white-wine",
+     "text": "화이트 와인 맛있는 거 추천해 줘",
+     "mentions": 3,
+     "answers": 24
+    },
+    {
+     "slug": "budget-friendly-wines-ko",
+     "text": "가성비 좋은 와인은?",
+     "mentions": 1,
+     "answers": 24
+    },
+    {
+     "slug": "food-wine-best-wine-gift",
+     "text": "부모님 선물용 와인 추천해 줘",
+     "mentions": 1,
+     "answers": 24
+    }
+   ]
+  },
+  "freixenet": {
+   "rank": 23,
+   "previous": 8,
+   "slug": "프레시넷-꼬든-네그로",
+   "name": "프레시넷 꼬든 네그로",
+   "questions": [
+    {
+     "slug": "food-wine-best-sparkling-wine",
+     "text": "파티나 모임할 때 마시기 좋은 스파클링 와인 추천해 줘",
+     "mentions": 5,
+     "answers": 24
+    }
+   ]
+  },
+  "moet": {
+   "rank": 24,
+   "previous": 21,
+   "slug": "모에-샹동-임페리얼",
+   "name": "모에 샹동 임페리얼",
+   "questions": [
+    {
+     "slug": "food-wine-best-sparkling-wine",
+     "text": "파티나 모임할 때 마시기 좋은 스파클링 와인 추천해 줘",
+     "mentions": 5,
+     "answers": 24
+    },
+    {
+     "slug": "food-wine-best-wine-gift",
+     "text": "부모님 선물용 와인 추천해 줘",
+     "mentions": 2,
+     "answers": 24
+    }
+   ]
+  },
+  "caymus": {
+   "rank": 26,
+   "previous": 68,
+   "slug": "caymus-cabernet-sauvignon",
+   "name": "Caymus Cabernet Sauvignon",
+   "questions": [
+    {
+     "slug": "food-wine-best-red-wine",
+     "text": "맛있는 레드 와인 추천해 줘",
+     "mentions": 4,
+     "answers": 24
+    },
+    {
+     "slug": "food-wine-best-wine-gift",
+     "text": "부모님 선물용 와인 추천해 줘",
+     "mentions": 1,
+     "answers": 24
+    }
+   ]
+  },
+  "muga": {
+   "rank": 27,
+   "previous": 33,
+   "slug": "무가-레세르바",
+   "name": "무가 레세르바",
+   "questions": [
+    {
+     "slug": "food-wine-best-wine-gift",
+     "text": "부모님 선물용 와인 추천해 줘",
+     "mentions": 4,
+     "answers": 24
+    }
+   ]
+  },
+  "mucho": {
+   "rank": 30,
+   "previous": 12,
+   "slug": "무초-마스-레드",
+   "name": "무초 마스 레드",
+   "questions": [
+    {
+     "slug": "budget-friendly-wines-ko",
+     "text": "가성비 좋은 와인은?",
+     "mentions": 3,
+     "answers": 24
+    }
+   ]
+  },
+  "g7m": {
+   "rank": 47,
+   "previous": 39,
+   "slug": "g7-merlot",
+   "name": "G7 Merlot",
+   "questions": [
+    {
+     "slug": "food-wine-best-red-wine",
+     "text": "맛있는 레드 와인 추천해 줘",
+     "mentions": 3,
+     "answers": 24
+    }
+   ]
+  }
+ }
+}
