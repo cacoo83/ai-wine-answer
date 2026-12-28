@@ -14,7 +14,8 @@ jobs:
       - uses: actions/setup-node@v4
         with: {node-version: 22}
       - run: npm test
-      - run: npm run fetch
+      - run: npm run fetch # 실패하면 저장소에 있는 지난 자료로 만든다. 화면에는 그 자료의 측정일이 나온다
+        continue-on-error: true
         env: {GENRANK_API_KEY: '${{ secrets.GENRANK_API_KEY }}'}
       - id: pages
         uses: actions/configure-pages@v5

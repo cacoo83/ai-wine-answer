@@ -5,12 +5,14 @@ const root=path.join(__dirname,'..'),env=path.join(root,'.env');
 if(!process.env.GENRANK_API_KEY&&fs.existsSync(env))process.loadEnvFile(env);
 const API=process.env.GENRANK_API_BASE||'https://www.genrank.com/api/v2',CAT='products-food-wine',GAP=Number(process.env.GENRANK_GAP_MS||6500); // 1분 10건 한도에 맞춤
 const RAW=(process.env.GENRANK_API_KEY||'').trim(),KEY=(RAW.match(/grk_[\w-]+/)||[RAW])[0]; // 이름이나 따옴표까지 붙여넣어도 키만 쓴다
+const mark=k=>require('crypto').createHash('sha256').update(k).digest('hex').slice(0,4);
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 async function get(p,tries=3){
  const res=await fetch(API+p,{headers:{Authorization:'Bearer '+KEY}});
  if(res.ok)return res.json();
  const body=await res.json().catch(()=>({})),after=Number(res.headers.get('retry-after')||30);
  if((res.status===429||res.status===503)&&body.code!=='QUOTA_EXCEEDED'&&tries>1&&after<=90){await wait(after*1000);return get(p,tries-1)}
+ if(res.status===401)console.error(`키 확인: ${KEY.length}글자, 확인 번호 ${mark(KEY)}`); // 키를 드러내지 않고 PC의 키와 대조한다
  throw new Error(`GenRank ${res.status} ${body.code||''} ${p.split('?')[0]}`);
 }
 (async()=>{
