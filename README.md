@@ -11,6 +11,12 @@
 - 가격: 2026년 12월 28일에 웹 검색으로 찾은 국내 온라인 판매가. 자동으로 수집하지 않습니다.
 - AI 도구: Claude 로 코드, 추천표 초안, 시연 영상 화면 녹화와 자막을 만들고 추천표는 소믈리에가 칸마다 확인해 고쳤습니다. ChatGPT 는 화면 디자인 시안 비교와 시연 영상에 깐 음악에 썼습니다.
 
+## 쓴 GenRank.com API 경로
+- `GET /api/v2/categories/products-food-wine/rankings?language=ko&limit=50` : 와인 분야 상위 50개의 순위와 이름. 손님이 말할 수 있는 와인 목록과 추천할 와인을 고르는 데 씀.
+- `GET /api/v2/entities/{slug}/overview?language=ko` : 와인별로 어떤 질문에서 몇 번 나왔는지. 첫 질문을 정하고 「먼저 묻는 이유」 표를 만드는 데 씀.
+
+받은 자료는 `data/genrank.json` 에 저장해 두고 씁니다. 받지 못하면 저장된 지난 자료로 만들고, 9일이 넘은 자료면 화면에 알립니다.
+
 ## 돌려 보기 (Node 22 이상, 설치할 패키지 없음)
     npm test
     node scripts/build.js --sample     키 없이 시험용 자료로 dist/ 만들기

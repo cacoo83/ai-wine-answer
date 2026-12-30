@@ -10,3 +10,6 @@ $('stock').onclick=e=>{const v=e.target.dataset.v;if(v){a={wine,open,stock:v};hi
 $('back').onclick=()=>{delete a[hist.pop()[0]];draw()};
 for(const v of location.hash.slice(1).split(',').filter(Boolean)){if(!a.stock){if(v==='yes'||v==='no')a.stock=v;continue}const s=step(a);if(!s.key||!s.opt[v])break;hist.push([s.key,s.opt[v]]);a[s.key]=v}
 draw();
+// 자료는 매주 일요일에 측정한다. 9일이 넘으면 새 자료를 못 받은 것이라 화면에 알린다.
+const week=document.body.dataset.week,days=(Date.now()-Date.parse(week+'T00:00:00+09:00'))/864e5;
+if(days>9){$('old').textContent=`이번 주 자료를 아직 받지 못해 ${Number(week.slice(5,7))}월 ${Number(week.slice(8))}일 자료로 보여 드립니다.`;$('old').hidden=false}
