@@ -16,3 +16,11 @@ button{font:inherit;font-weight:600;min-height:50px;padding:6px 10px;border:1.5p
 .why{margin-top:28px;border-top:1.5px solid var(--ink);padding-top:16px}h2{font-size:16px}.why p,footer p{color:var(--dim);font-size:14px;margin-top:4px}.why .src{margin-top:12px}
 table{width:100%;border-collapse:collapse;margin-top:8px;font-size:15px}td{padding:10px 0;border-bottom:1px dashed var(--line)}td:last-child{text-align:right;white-space:nowrap;padding-left:12px;font-variant-numeric:tabular-nums}footer{margin-top:24px}
 .why .old{margin-top:12px;color:var(--wine);font-weight:600}
+
+.note{width:100%;margin-top:8px;border-style:dashed}.note:disabled{color:var(--dim);border-color:var(--line);background:none;cursor:default}
+.fact{padding:12px 0;border-bottom:1px dashed var(--line);font-size:15px}#act{margin-top:14px}#show{background:var(--wine);border-color:var(--wine);color:#fff}
+ul{list-style:none;padding:0;margin-top:8px}ul li{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px dashed var(--line);padding:6px 0}ul b,ul span{display:block}#book ul p{margin:0;color:var(--ink);font-size:16px}ul span{color:var(--dim);font-size:14px}ul .back{flex:none;min-width:48px}
+form{display:flex;gap:8px;margin-top:12px}input{flex:1;min-width:0;font:inherit;min-height:50px;padding:6px 12px;border:1.5px solid var(--ink);border-radius:2px;background:#fff;color:var(--ink)}form button{flex:none}
+.why .found{color:var(--ink);font-size:17px;font-weight:600;line-height:1.5;margin-top:6px}
+#say{position:fixed;left:20px;right:20px;bottom:20px;max-width:390px;margin:auto;padding:14px 16px;background:var(--ink);color:#fff;font-size:15px}
+dialog{width:100%;max-width:none;height:100%;max-height:none;border:0;padding:28px 24px;background:var(--paper);color:var(--ink)}dialog[open]{display:flex;flex-direction:column;justify-content:center;gap:14px}dialog p{font-size:22px;font-weight:600;color:var(--wine)}dialog .big{font-size:44px;line-height:1.22;font-weight:850;letter-spacing:-.04em;color:var(--ink)}dialog #cd{color:var(--ink);font-weight:500}dialog button{margin-top:36px}
